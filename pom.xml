@@ -19,7 +19,7 @@
     <properties>
         <java.version>1.8</java.version>
         <junit.version>4.11</junit.version>
-        <springfox.version>2.2.2</springfox.version>
+        <springfox.version>3.0.0</springfox.version>
         <swagger-maven-plugin.version>3.1.2</swagger-maven-plugin.version>
         <generated-docs-base>${project.build.directory}/generated/</generated-docs-base>
     </properties>
