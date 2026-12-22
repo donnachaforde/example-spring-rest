@@ -4,3 +4,6 @@ target
 # ignore intellij project directory
 .idea
 *.iml
+
+# ignore VS Code workspace settings
+.vscode/
